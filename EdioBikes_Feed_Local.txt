@@ -150,7 +150,7 @@
 1,58319,40,out_of_stock
 1,KIT-000001,1430,out_of_stock
 1,80334,20,in_stock
-1,80333,25,in_stock
+1,80333,25,out_of_stock
 1,0382,15,in_stock
 1,51321,15,in_stock
 1,51601,20,in_stock
